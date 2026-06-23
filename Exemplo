@@ -1,0 +1,5 @@
+{
+  "help": "Comandos: help, sobre, hora",
+  "sobre": "Terminal criado por mim",
+  "hora": "Use o comando time"
+}
